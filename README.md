@@ -41,7 +41,7 @@ Este roteiro apresenta quatro experimentos para uma aula introdutória sobre red
 
 ### Figura 1: Aprendizado da rede neural
 
-![Experimento 1 - treinamento com dataset Circle](imagens/experimento-1.png)
+![Experimento 1 - treinamento com dataset Circle](images/experimento-1.png)
 
 *Substitua o caminho acima pelo nome do seu print. Sugestão: capture a arquitetura, a saída e o erro após o treinamento.*
 
@@ -80,7 +80,7 @@ Este roteiro apresenta quatro experimentos para uma aula introdutória sobre red
 
 ### Figura 2: Comparação de arquiteturas
 
-![Experimento 2 - comparação entre arquiteturas](imagens/experimento-2.png)
+![Experimento 2 - comparação entre arquiteturas](images/experimento-2.png)
 
 *Insira um print comparativo das duas configurações, ou monte uma imagem com as duas capturas lado a lado.*
 
@@ -124,7 +124,7 @@ Este roteiro apresenta quatro experimentos para uma aula introdutória sobre red
 
 ### Figura 3: Comparação das taxas de aprendizado
 
-![Experimento 3 - comparação de learning rates](imagens/experimento-3.png)
+![Experimento 3 - comparação de learning rates](images/experimento-3.png)
 
 *Insira uma montagem com os resultados das três taxas, preferencialmente com o mesmo número de épocas.*
 
@@ -163,7 +163,7 @@ Este roteiro apresenta quatro experimentos para uma aula introdutória sobre red
 
 ### Figura 4: Classificação do conjunto Spiral
 
-![Experimento 4 - classificação de espirais](imagens/experimento-4.png)
+![Experimento 4 - classificação de espirais](images/experimento-4.png)
 
 *Insira uma montagem com as três arquiteturas e seus respectivos resultados.*
 
